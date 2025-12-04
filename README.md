@@ -1,2 +1,2 @@
 # Data-Augmentation-with-PGGAN-Multiclass-Classification-with-VGG16
-C13_Data Augmentation with PGGAN & Multiclass Classification with VGG16 (1)
+https://drive.google.com/drive/folders/1VeEfel_ZqFy6oOa2cV2eC4mLfr3CnVgf?usp=drive_link
